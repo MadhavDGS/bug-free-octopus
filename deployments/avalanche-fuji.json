@@ -1,0 +1,9 @@
+{
+  "network": "avalanche-fuji",
+  "contractAddress": "0x7F6754A20Bd2f4401B5f742F5A05eBF3624785EB",
+  "deploymentBlock": 45155902,
+  "deploymentHash": "0xbaa91e2c019f6be1bfebc4f10885d6e20975860c08ecfcf07d4117a6c2bea49c",
+  "gasUsed": "1747235",
+  "timestamp": "2025-08-24T01:25:16.133Z",
+  "explorerUrl": "https://testnet.snowtrace.io/address/0x7F6754A20Bd2f4401B5f742F5A05eBF3624785EB"
+}

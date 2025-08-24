@@ -1,0 +1,49 @@
+{
+  "name": "ethical-ai-firewall",
+  "version": "1.0.0",
+  "description": "Blockchain-based AI Firewall for Avalanche Hackathon",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy-contract": "npx hardhat run scripts/deploy.js --network fuji"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@mediapipe/camera_utils": "^0.3.1675466862",
+    "@mediapipe/drawing_utils": "^0.3.1675466124",
+    "@mediapipe/face_mesh": "^0.4.1633559619",
+    "@mediapipe/pose": "^0.5.1675469404",
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.18.0",
+    "dotenv": "^17.2.1",
+    "ethers": "^5.7.2",
+    "framer-motion": "^10.16.16",
+    "ogl": "^1.0.11",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^7.8.2",
+    "three": "^0.168.0",
+    "three-fbx-loader": "^1.0.3",
+    "three-stdlib": "^2.36.0"
+  },
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "@vitejs/plugin-react": "^4.0.3",
+    "autoprefixer": "^10.4.15",
+    "hardhat": "^2.17.1",
+    "postcss": "^8.4.29",
+    "tailwindcss": "^3.3.3",
+    "vite": "^4.4.5"
+  },
+  "keywords": [
+    "blockchain",
+    "ai",
+    "avalanche",
+    "ethics",
+    "firewall"
+  ],
+  "author": "Team1",
+  "license": "MIT"
+}
